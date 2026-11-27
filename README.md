@@ -38,6 +38,12 @@ http://15.206.88.31/
 ## Conclusion 
 Display nginx welcome page with candidate name 
 
+<img width="803" height="709" alt="image" src="https://github.com/user-attachments/assets/58b87745-99a1-400b-9727-0914f7278d6c" />
+
+
+<img width="940" height="229" alt="image" src="https://github.com/user-attachments/assets/3346e276-d1ba-4293-832c-b8a6c52a9e1a" />
+
+
 B:- 
 Step1 create an Amazon MySQl Databse using private db subnet group 
 
@@ -78,10 +84,13 @@ INSERT INTO customers VALUES
 
 SELECT * FROM customers;
 
-+-------------+------------+-----------+------+--------+------------+
-| customer_id | first_name | last_name | age  | gender | product    |
-+-------------+------------+-----------+------+--------+------------+
-|         101 | Aarav      | Sharma    |   20 | Male   | NOTE BOOK  |
-|         102 | Kabir      | Singh     |   22 | Male   | PEN        |
-+-------------+------------+-----------+------+--------+------------+
+##Conclusion 
+
+<img width="940" height="546" alt="image" src="https://github.com/user-attachments/assets/71628d87-e982-46f4-9763-54f5f3f79f48" />
+<img width="940" height="760" alt="image" src="https://github.com/user-attachments/assets/989b1348-9696-41c8-a038-9cff02a0740a" />
+<img width="448" height="215" alt="image" src="https://github.com/user-attachments/assets/59668f3e-65b6-45b2-99ff-b9a7ccc9b368" />
+<img width="940" height="373" alt="image" src="https://github.com/user-attachments/assets/e38b3d9f-2058-4047-84c9-98b5bb5878ff" />
+
+
+
 

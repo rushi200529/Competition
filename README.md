@@ -14,7 +14,13 @@ create two private subnets in different AZ 10.0.2.0/24 and 10.0.3.0/24
 Step 4
 Create IGW and configure the public route table with default route of the IGW
 Step 5
-launch instance 
+launch instance
+
+#### VPC RESOURCE MAP
+<img width="940" height="265" alt="image" src="https://github.com/user-attachments/assets/7f65f8fa-8d0a-4287-bc1d-f9f1ff61e14b" />
+<img width="940" height="275" alt="image" src="https://github.com/user-attachments/assets/6ba28e7f-eb00-4564-83b3-db37ef16bffc" />
+
+
 Step 6 
 install sever
 $sudo apt update 

@@ -93,6 +93,7 @@ SELECT * FROM customers;
 
 #InfrastructureDaigram
 
-<img width="762" height="480" alt="image" src="https://github.com/user-attachments/assets/055a64b0-36f2-4cd0-ba3d-360485503118" />
+<img width="1895" height="1200" alt="Untitled" src="https://github.com/user-attachments/assets/2642c464-1c47-446c-907c-1f5eb4e988f1" />
+
 
 

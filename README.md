@@ -91,6 +91,8 @@ SELECT * FROM customers;
 <img width="448" height="215" alt="image" src="https://github.com/user-attachments/assets/59668f3e-65b6-45b2-99ff-b9a7ccc9b368" />
 <img width="940" height="373" alt="image" src="https://github.com/user-attachments/assets/e38b3d9f-2058-4047-84c9-98b5bb5878ff" />
 
+#InfrastructureDaigram
 
+<img width="762" height="480" alt="image" src="https://github.com/user-attachments/assets/055a64b0-36f2-4cd0-ba3d-360485503118" />
 
 
